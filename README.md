@@ -12,43 +12,43 @@ It runs on GitHub Actions, with no server, no personal token and no runtime depe
 ## Fastest growing
 
 <!-- trends:start -->
-_Last updated: 2026-12-29 (UTC)_
+_Last updated: 2026-12-30 (UTC)_
 
 ### ai-agents
 
-**1 day** (since 2026-12-28)
+**1 day** (since 2026-12-29)
 
 | # | Repo | Gained | Stars | Language | About |
 |--:|---|--:|--:|---|---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | +2,733 | 222,339 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy… |
-| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | +1,462 | 57,570 | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-ba… |
-| 3 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | +632 | 41,709 | Rust | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headle… |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +629 | 221,651 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the c… |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +626 | 331,493 | JavaScript | The agent harness performance optimization system. Skills, instincts, memory, security, a… |
-| 6 | [PopostAI/popost](https://github.com/PopostAI/popost) | +597 | 12,982 | TypeScript | Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, includ… |
-| 7 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +593 | 116,133 | TypeScript | Open-source AI video editor: edit your footage, create and remake any video with Claude C… |
-| 8 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | +504 | 302,154 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
-| 9 | [future-agi/omega](https://github.com/future-agi/omega) | +436 | 7,616 | TypeScript | Next-generation open-source framework for long-running, self-improving autonomous AI agen… |
-| 10 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | +426 | 225,352 | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your a… |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | +2,798 | 225,137 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy… |
+| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | +1,633 | 59,203 | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-ba… |
+| 3 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | +1,405 | 8,665 | TypeScript | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games… |
+| 4 | [thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol) | +741 | 2,046 | Python | New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screen… |
+| 5 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +717 | 222,368 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the c… |
+| 6 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | +706 | 277,942 | Python | The agent that grows with you |
+| 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | +673 | 302,827 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
+| 8 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | +645 | 116,778 | TypeScript | Open-source AI video editor: edit your footage, create and remake any video with Claude C… |
+| 9 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +641 | 166,941 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowle… |
+| 10 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | +601 | 42,310 | Rust | A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headle… |
 
 **7 days:** not enough history yet.
 
 ### developer-tools
 
-**1 day** (since 2026-12-28)
+**1 day** (since 2026-12-29)
 
 | # | Repo | Gained | Stars | Language | About |
 |--:|---|--:|--:|---|---|
-| 1 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +629 | 221,651 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the c… |
-| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +626 | 331,493 | JavaScript | The agent harness performance optimization system. Skills, instincts, memory, security, a… |
-| 3 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +398 | 166,300 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowle… |
-| 4 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | +337 | 115,280 | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagr… |
-| 5 | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | +286 | 17,849 | TypeScript | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence… |
-| 6 | [superplanehq/superplane](https://github.com/superplanehq/superplane) | +243 | 10,986 | Go | Open source workflow engine for building your software factory. |
-| 7 | [KettuAI/Kettu](https://github.com/KettuAI/Kettu) | +216 | 3,366 | TypeScript | Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side… |
-| 8 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | +195 | 11,687 | Python | OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn |
-| 9 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | +190 | 55,890 | Python | 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core a… |
-| 10 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | +149 | 91,657 | Rust | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rus… |
+| 1 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | +717 | 222,368 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the c… |
+| 2 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | +641 | 166,941 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowle… |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +528 | 332,021 | JavaScript | The agent harness performance optimization system. Skills, instincts, memory, security, a… |
+| 4 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | +473 | 115,753 | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagr… |
+| 5 | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | +258 | 18,107 | TypeScript | Open-source IDE with a workspace for running coding agents in parallel. Code intelligence… |
+| 6 | [KettuAI/Kettu](https://github.com/KettuAI/Kettu) | +236 | 3,602 | TypeScript | Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side… |
+| 7 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | +224 | 8,656 | Rust | Find what's slow, test a fix in a private copy and prove the time saved, with the diff an… |
+| 8 | [getpaseo/paseo](https://github.com/getpaseo/paseo) | +210 | 29,396 | TypeScript | Orchestrate multiple coding agents from desktop and mobile |
+| 9 | [superplanehq/superplane](https://github.com/superplanehq/superplane) | +176 | 11,162 | Go | Open source workflow engine for building your software factory. |
+| 10 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | +162 | 91,819 | Rust | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rus… |
 
 **7 days:** not enough history yet.
 <!-- trends:end -->
