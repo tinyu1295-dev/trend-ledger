@@ -23,4 +23,6 @@ export interface CommitAuthor {
 export interface Config {
   topics: string[];
   commitAuthor: CommitAuthor | null;
+  tableSize: number;
+  windows: number[];
 }

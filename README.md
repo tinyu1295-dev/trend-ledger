@@ -66,7 +66,17 @@ The first run clears the history copied from this repo and starts yours. After t
 | Key | Meaning |
 |---|---|
 | `topics` | GitHub topics to track, in lowercase, such as `"ai-agents"`. |
+| `tableSize` | Maximum rows per table. Optional positive integer, default `10`. |
+| `windows` | Comparison periods in days, in display order. Optional, default `[1, 7]`. Use a non-empty list of distinct integers from 1 to 36,500. |
 | `commitAuthor` | `null` commits as the repo owner, using their private GitHub `noreply` address. In an organization's repo, set `{ "name": "…", "email": "…" }` instead, with an email linked to your GitHub account. |
+
+For example, to show up to five repositories per table over the last week and the last 30 days, use this `trend-ledger.config.json`:
+
+```json
+{ "topics": ["developer-tools"], "tableSize": 5, "windows": [7, 30] }
+```
+
+These settings take effect the next time a changed snapshot is saved. Each period needs its own baseline.
 
 ## How it works
 

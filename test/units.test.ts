@@ -7,11 +7,25 @@ import { clean, replaceReport } from "../src/readme.ts";
 import { serialize } from "../src/store.ts";
 
 test("config rejects unsafe or missing topics", () => {
-  assert.deepEqual(parseConfig('{"topics":["ai-agents"]}'), { topics: ["ai-agents"], commitAuthor: null });
+  assert.deepEqual(parseConfig('{"topics":["ai-agents"]}'), {
+    topics: ["ai-agents"], commitAuthor: null, tableSize: 10, windows: [1, 7],
+  });
   for (const topics of [[], ["../x"], ["a b"], ["AI"], ["a", "a"], "ai", [1]]) {
     assert.throws(() => parseConfig(JSON.stringify({ topics })), /Config/);
   }
   assert.throws(() => parseConfig('{"topics":["ai"],"commitAuthor":{"name":"x"}}'), /commitAuthor/);
+});
+
+test("report options default independently and reject invalid values", () => {
+  const config = (options: object) => parseConfig(JSON.stringify({ topics: ["tools"], ...options }));
+  assert.deepEqual(config({ tableSize: 3 }).windows, [1, 7]);
+  assert.equal(config({ windows: [14] }).tableSize, 10);
+  for (const tableSize of [0, -1, 1.5, "2", null, Number.MAX_SAFE_INTEGER + 1]) {
+    assert.throws(() => config({ tableSize }), /tableSize/);
+  }
+  for (const windows of [null, 1, [], [0], [1, -7], [1.5], ["2"], [2, 2], [Number.MAX_SAFE_INTEGER]]) {
+    assert.throws(() => config({ windows }), /windows/);
+  }
 });
 
 test("baseline tolerates a missed run but not a long gap", () => {

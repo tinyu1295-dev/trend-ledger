@@ -31,6 +31,17 @@ test("saves snapshots and reports growth on the second day", async () => {
   assert.deepEqual(await readdir(join(root, "data/ai")), ["2026-01-01.json", "2026-01-02.json"]);
 });
 
+test("custom windows keep their order and limit each table after ranking", async () => {
+  const config = { topics: ["tools"], tableSize: 1, windows: [4, 2] };
+  await writeFile(join(root, "trend-ledger.config.json"), JSON.stringify(config));
+  await take("2026-01-01", [repo(1, 10), repo(2, 10)]);
+  await take("2026-01-03", [repo(1, 12), repo(2, 40)]);
+  await take("2026-01-05", [repo(1, 30), repo(2, 45)]);
+  const text = await readme();
+  assert.deepEqual(text.match(/^\*\*.+$/gm), ["**4 days** (since 2026-01-01)", "**2 days** (since 2026-01-03)"]);
+  assert.deepEqual(text.match(/\[o\/r\d\]/g), ["[o/r2]", "[o/r1]"]);
+});
+
 test("writes nothing when no data changed", async () => {
   await take("2026-01-01", [repo(1, 100)]);
   assert.equal(await take("2026-01-02", [repo(1, 100)]), false);

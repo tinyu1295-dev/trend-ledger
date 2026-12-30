@@ -6,9 +6,6 @@ import { renderReport, replaceReport, type TopicReport, type Window } from "./re
 import { Store } from "./store.ts";
 import type { Repo, Snapshot } from "./types.ts";
 
-const WINDOWS = [1, 7];
-const TABLE_SIZE = 10;
-
 export interface RunOptions {
   root: string;
   date: string;
@@ -60,9 +57,9 @@ export async function run({ root, date, repositoryId, fetchTopic, log = () => {}
   for (const [topic, repos] of fetched) {
     const dates = await store.dates(topic);
     const windows: Window[] = [];
-    for (const days of WINDOWS) {
+    for (const days of config.windows) {
       const baseline = pickBaseline(dates, date, days);
-      const growth = baseline ? fastestGrowing(repos, await store.read(topic, baseline), TABLE_SIZE) : [];
+      const growth = baseline ? fastestGrowing(repos, await store.read(topic, baseline), config.tableSize) : [];
       windows.push({ days, baseline, growth });
     }
     reports.push({ topic, windows });
